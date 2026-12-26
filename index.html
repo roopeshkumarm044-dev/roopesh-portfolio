@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Roopesh | Data Analyst and Web Developer</title>
+  <link href="https://fonts.googleapis.com/css2?family=Sora:wght@600;700&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Bar that fills as you scroll -->
+  <div id="progress"></div>
+
+  <header>
+    <a href="#home" class="logo">Roopesh</a>
+    <button id="menu-btn" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav id="nav">
+      <a href="#home">Home</a>
+      <a href="#about">About</a>
+      <a href="#skills">Skills</a>
+      <a href="#projects">Projects</a>
+      <a href="#achievements">Achievements</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <main>
+    <section id="home" class="hero">
+      <div>
+        <h1>Roopesh</h1>
+        <p class="role">BCA Student | Aspiring Data Analyst | Web Developer</p>
+        <p>I am a BCA student from India, learning to work with data and build for the web.</p>
+        <a href="#projects" class="btn">View my project</a>
+        <a href="#contact" class="btn outline">Contact me</a>
+      </div>
+
+      <!-- Interactive SQL card (used instead of a photo) -->
+      <div class="query">
+        <pre><code><b>SELECT</b> skill, category
+<b>FROM</b> roopesh_skills;</code></pre>
+        <button id="run" class="btn">Run query</button>
+        <table id="result" aria-live="polite">
+          <tr><td>SQL</td><td>Data</td></tr>
+          <tr><td>Excel</td><td>Data</td></tr>
+          <tr><td>Python (basics)</td><td>Programming</td></tr>
+          <tr><td>HTML, CSS, JS</td><td>Web</td></tr>
+        </table>
+      </div>
+    </section>
+
+    <section id="about" class="reveal">
+      <h2>About me</h2>
+      <p>I am interested in technology, programming and data analytics. I enjoy learning how data can answer questions and how code can turn an idea into something people can use.</p>
+      <p>I am currently studying BCA and growing my skills as an aspiring data analyst and web developer.</p>
+    </section>
+
+    <section id="skills" class="reveal">
+      <h2>Skills</h2>
+      <p class="hint">Swipe to see more</p>
+      <ul class="swipe">
+        <li><h3>SQL</h3><p>Querying and working with databases.</p></li>
+        <li><h3>Python</h3><p>Basic programming knowledge.</p></li>
+        <li><h3>HTML</h3><p>Structuring web pages.</p></li>
+        <li><h3>CSS</h3><p>Styling and responsive layouts.</p></li>
+        <li><h3>JavaScript</h3><p>Basics of adding interactivity.</p></li>
+        <li><h3>Excel</h3><p>Organising and analysing data.</p></li>
+      </ul>
+    </section>
+
+    <section id="projects" class="reveal">
+      <h2>Projects</h2>
+      <article class="card">
+        <h3>AgriConnect</h3>
+        <p>A project built for a hackathon.</p>
+        <button class="btn outline" id="details-btn" aria-expanded="false">Show details</button>
+        <div id="details">
+  <div>
+    <p><strong>My role:</strong> Coder</p>
+    <p><strong>Challenge I faced:</strong> An API problem was causing errors on our website.</p>
+    <p><strong>Tools used:</strong> Claude, Google API, and ChatGPT for the description</p>
+  </div>
+</div>
+      </article>
+    </section>
+
+    <section id="achievements" class="reveal">
+      <h2>Achievements</h2>
+      <div class="timeline">
+        <div>
+          <h3>Hackathon participation</h3>
+          <!-- TODO: add event name and date -->
+          <p>Took part in a hackathon with the AgriConnect project.<br>[Event name, date]</p>
+        </div>
+        <div>
+          <h3>Internship experience</h3>
+          <!-- TODO: add your internship details -->
+          <p>[Role, organisation, duration]<br>[What you worked on]</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="reveal">
+      <h2>Contact</h2>
+      <p>You can reach me by email or connect with me on LinkedIn.</p>
+      <!-- TODO: replace the placeholder LinkedIn link -->
+      <a class="btn" href="mailto:roopeshkumarm044@gmail.com">roopeshkumarm044@gmail.com</a>
+      <a class="btn outline" href="https://www.linkedin.com/in/your-profile" target="_blank" rel="noopener">LinkedIn (placeholder)</a>
+    </section>
+  </main>
+
+  <footer>© <span id="year"></span> Roopesh</footer>
+  <script src="script.js"></script>
+</body>
+</html>
